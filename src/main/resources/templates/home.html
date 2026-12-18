@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureGRC | Dashboard</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">Secure<span>GRC</span></div>
+
+        <p class="sidebar-subtitle">
+            Govern. Assess. Protect. Comply.
+        </p>
+
+        <nav class="sidebar-nav">
+            <a href="/" class="active">Dashboard</a>
+            <a href="#">Risk Register</a>
+            <a href="#">Compliance</a>
+            <a href="#">Audits</a>
+            <a href="#">Incidents</a>
+            <a href="#">Governance</a>
+            <a href="#">Privacy</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="page-header">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to your SecureGRC overview.</p>
+            </div>
+        </header>
+
+        <!-- Overview Cards -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Risks</h3>
+                <p class="stat-value">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Open Audits</h3>
+                <p class="stat-value">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Compliance Score</h3>
+                <p class="stat-value">0%</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Incidents</h3>
+                <p class="stat-value">0</p>
+            </div>
+
+        </section>
+
+        <!-- Dashboard Panels -->
+        <section class="dashboard-grid">
+
+            <div class="dashboard-panel">
+                <h2>Risk Overview</h2>
+                <p>No risk records have been added yet.</p>
+            </div>
+
+            <div class="dashboard-panel">
+                <h2>Compliance Frameworks</h2>
+                <p>ISO 27001:2022</p>
+                <p>NIST CSF 2.0</p>
+                <p>South Africa POPIA</p>
+            </div>
+
+            <div class="dashboard-panel">
+                <h2>Recent Activity</h2>
+                <p>No recent activity to display.</p>
+            </div>
+
+            <div class="dashboard-panel">
+                <h2>System Status</h2>
+                <p>SecureGRC application is running.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
